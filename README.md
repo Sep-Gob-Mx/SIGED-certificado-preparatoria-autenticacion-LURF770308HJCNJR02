@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-LURF770308HJCNJR02
+LURF770308HJCNJR02
